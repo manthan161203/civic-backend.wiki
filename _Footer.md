@@ -1,0 +1,1 @@
+[civic-backend repository](https://github.com/manthan161203/civic-backend) · [civic-frontend wiki](https://github.com/manthan161203/civic-frontend/wiki) · Civic Seva is an independent platform, not an official or government service.
